@@ -75,3 +75,7 @@ ar = [10,20,30,40];
 remove = ar.splice(2,2,50,60); //splice( startIndex , deleteCount=1 , values u want to add )
 console.log(ar);//[10,20,50,60]
 console.log(remove);//[30,40] 
+
+ar = [10,20,30,40,50,60];
+console.log(ar.indexOf(40));//3
+console.log(ar.indexOf(90));//-1
