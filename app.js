@@ -82,3 +82,6 @@ console.log(ar.indexOf(90));//-1
 
 console.log(ar.indexOf(30));//2 always give the 1st occurance
 console.log(ar.lastIndexOf(30));//5 always give the last occurance
+
+console.log(ar.includes(30));//true
+console.log(ar.includes(100));//false
