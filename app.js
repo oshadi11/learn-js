@@ -1,0 +1,33 @@
+//----------------CALL BACK FUNCTION------------------
+
+//Example 1
+
+function fun1(){
+
+}
+function fun2(fun1){
+    fun1();
+}
+
+//Example 2
+function add(x,y){
+    return x+y;
+}
+
+function sub(x,y){
+    return x-y;
+}
+
+function mul(x,y){
+    return x*y;
+}
+
+function calc(x,y,callback){ //this callback is the reference for function whatever we want to call
+    return callback(x,y);
+}
+
+console.log(calc(x,y,sub));
+console.log(calc(x,y,add));
+console.log(calc(x,y,mul));
+
+
