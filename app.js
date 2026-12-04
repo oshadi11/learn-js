@@ -30,4 +30,8 @@ console.log(calc(x,y,sub));
 console.log(calc(x,y,add));
 console.log(calc(x,y,mul));
 
+//----------------ARRAYS------------------
+
+let ar = [10,20,30,40];
+console.log(ar); //[10,20,30,40]
 
