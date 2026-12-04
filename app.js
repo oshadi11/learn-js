@@ -85,3 +85,19 @@ console.log(ar.lastIndexOf(30));//5 always give the last occurance
 
 console.log(ar.includes(30));//true
 console.log(ar.includes(100));//false
+
+//---------------- MAP FUNCTION ---------------
+let numbers = [1,4,9,16];
+
+//------- 1st way
+function squareRoot(x){
+
+   return Math.sqrt(x);
+
+}
+
+let result = numbers.map(squareRoot);//map(callBackFunction)
+
+console.log(numbers);// [1,4,9,16] 
+console.log(result);// [1,2,3,4]
+
