@@ -96,7 +96,41 @@ function squareRoot(x){
 
 }
 
-let result = numbers.map(squareRoot);//map(callBackFunction)
+let result1 = numbers.map(squareRoot);//map(callBackFunction)
+
+
+//------- 2nd way
+let result2 = numbers.map(function squareRoot(x){
+
+    return Math.sqrt(x);
+
+});
+
+
+//------- 3rd way ---- 
+// remove the name because only use it inside map function
+
+let result3 = numbers.map(function(x){
+
+    return Math.sqrt(x);
+
+});
+
+//------- 4th way ---- 
+// remove the function keyword and make it an arrow function
+let result4 = numbers.map((x) =>{
+
+    return Math.sqrt(x);
+
+});
+
+//------- 5th way ---- 
+// if we have only one line in function no need of brackets
+let result5 = numbers.map((x) => Math.sqrt(x));
+
+//------- 6th way ---- 
+// if we have only have one parameter then brackets can remove 
+let result6 = numbers.map(x => Math.sqrt(x));
 
 console.log(numbers);// [1,4,9,16] 
 console.log(result);// [1,2,3,4]
