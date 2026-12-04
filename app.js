@@ -35,3 +35,8 @@ console.log(calc(x,y,mul));
 let ar = [10,20,30,40];
 console.log(ar); //[10,20,30,40]
 
+//There are many built-in methods in array class 
+
+ar.push(50); //to add an element at the end
+console.log(ar);//[10,20,30,40,50]
+
