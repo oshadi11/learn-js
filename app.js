@@ -50,3 +50,28 @@ console.log(x);//50
 let y = ar.shift(); //remove the first element
 console.log(ar);//[10,20,30,40]
 console.log(y);//60
+
+let remove = ar.splice(2,1); //splice( startIndex , deleteCount , items )
+console.log(ar);//[10,20,40]
+console.log(remove);//[30]
+
+ar = [10,20,30,40];
+
+//we can also add elements with splice method
+remove = ar.splice(2,0,50); //splice( startIndex , deleteCount=0 , value u want to add )
+console.log(ar);//[10,20,50,30,40]
+console.log(remove);//[] nothing removed :)
+
+ar = [10,20,30,40];
+
+//we can also replace elements with a new value
+remove = ar.splice(2,1,50); //splice( startIndex , deleteCount=1 , value u want to add )
+console.log(ar);//[10,20,50,40]
+console.log(remove);//[30] 
+
+ar = [10,20,30,40];
+
+//we can also replace elements with new values
+remove = ar.splice(2,2,50,60); //splice( startIndex , deleteCount=1 , values u want to add )
+console.log(ar);//[10,20,50,60]
+console.log(remove);//[30,40] 
