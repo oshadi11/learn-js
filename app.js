@@ -76,6 +76,9 @@ remove = ar.splice(2,2,50,60); //splice( startIndex , deleteCount=1 , values u w
 console.log(ar);//[10,20,50,60]
 console.log(remove);//[30,40] 
 
-ar = [10,20,30,40,50,60];
+ar = [10,20,30,40,50,30];
 console.log(ar.indexOf(40));//3
 console.log(ar.indexOf(90));//-1
+
+console.log(ar.indexOf(30));//2 always give the 1st occurance
+console.log(ar.lastIndexOf(30));//5 always give the last occurance
