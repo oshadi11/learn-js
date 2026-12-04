@@ -42,3 +42,7 @@ console.log(ar);//[10,20,30,40,50]
 
 ar.unshift(60); //to add an element to the begining
 console.log(ar);//[60,10,20,30,40,50]
+
+let x = ar.pop(); //remove the last element
+console.log(ar);//[60,10,20,30,40]
+console.log(x);//50
