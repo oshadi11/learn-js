@@ -165,3 +165,10 @@ console.log(res);
 // }, initialValue);
 
 
+//------------ SOME FUNCTION -----------------
+//we can just search for an element if entire array has one of that value it will return true 
+let score = [85,72,90,67];
+
+let hasGradeA = score.some(x => x>85);
+//it checks every element if >85 if not move on to next element when this condition satisfied 
+console.log(hasGradeA);
