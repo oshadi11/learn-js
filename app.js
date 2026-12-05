@@ -25,10 +25,11 @@ function mul(x,y){
 function calc(x,y,callback){ //this callback is the reference for function whatever we want to call
     return callback(x,y);
 }
-
-console.log(calc(x,y,sub));
-console.log(calc(x,y,add));
-console.log(calc(x,y,mul));
+let a = 20;
+let b=40;
+console.log(calc(a,b,sub));
+console.log(calc(a,b,add));
+console.log(calc(a,b,mul));
 
 //----------------ARRAYS------------------
 
@@ -133,5 +134,21 @@ let result5 = numbers.map((x) => Math.sqrt(x));
 let result6 = numbers.map(x => Math.sqrt(x));
 
 console.log(numbers);// [1,4,9,16] 
-console.log(result);// [1,2,3,4]
+console.log(result1);// [1,2,3,4]
 
+
+//---------------- FILTER FUNCTION ----------------
+let ages = [32,15,19,12,45];
+
+function checkAge(x){
+    if (x>18) {
+        return true;
+    } else {
+     return false;   
+    }
+}
+
+// result = ages.filter(checkAge);
+
+result = ages.filter(x => x>18);
+console.log(result);
