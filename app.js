@@ -152,3 +152,16 @@ function checkAge(x){
 
 result = ages.filter(x => x>18);
 console.log(result);
+
+//---------------- REDUCE FUNCTION -----------------
+numbers = [1,4,9,16];
+
+total = 0;
+let res = numbers.reduce((total,x) => total+x , 0);
+console.log(res);
+
+// array.reduce((accumulator, currentValue) => {
+//     return accumulator + currentValue;
+// }, initialValue);
+
+
