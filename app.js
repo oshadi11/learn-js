@@ -178,3 +178,9 @@ console.log(hasGradeA);
 
 let hasPass = score.every(x => x>50);
 console.log(hasPass);
+
+//------------ FIND FUNCTION -----------------
+//returns the first value that statisfy the condition
+
+let search = score.find(x => x>75);
+console.log(search);//85
