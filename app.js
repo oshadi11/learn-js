@@ -172,3 +172,9 @@ let score = [85,72,90,67];
 let hasGradeA = score.some(x => x>85);
 //it checks every element if >85 if not move on to next element when this condition satisfied 
 console.log(hasGradeA);
+
+//------------ EVERY FUNCTION -----------------
+//only if every element satisfy the condition it return true if any single element condition not true it will return false
+
+let hasPass = score.every(x => x>50);
+console.log(hasPass);
