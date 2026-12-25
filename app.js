@@ -173,14 +173,32 @@ let hasGradeA = score.some(x => x>85);
 //it checks every element if >85 if not move on to next element when this condition satisfied 
 console.log(hasGradeA);
 
+
 //------------ EVERY FUNCTION -----------------
 //only if every element satisfy the condition it return true if any single element condition not true it will return false
 
 let hasPass = score.every(x => x>50);
 console.log(hasPass);
 
+ 
 //------------ FIND FUNCTION -----------------
 //returns the first value that statisfy the condition
 
 let search = score.find(x => x>75);
 console.log(search);//85
+
+//--------- argument KEYWORD ---------------------
+function argumentList(a,b,c){
+    return arguments;
+}
+
+console.log(argumentList(10,20,30)); //[10,20,30] we can get a list of arguments in a function 
+
+//but-----------------
+
+// const arguList = (a,b,c) =>{
+//     return arguments;
+// }
+// console.log(arguList(10,20,30)); 
+
+// we cant use arguments keyword in an arrow function
