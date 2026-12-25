@@ -202,3 +202,18 @@ console.log(argumentList(10,20,30)); //[10,20,30] we can get a list of arguments
 // console.log(arguList(10,20,30)); 
 
 // we cant use arguments keyword in an arrow function
+
+//---------------- SPREAD OPERATOR ------------------
+let arr1 = [10,20,30];
+
+//argumentList(arr1);//wrong
+argumentList(arr1[0],arr1[1],arr1[2]); //there is a more easier way
+
+argumentList(...arr1); //this operator automatically runs argumentList(arr1[0],arr1[1],arr1[2]) like this
+
+//With this we can combine arrays and objects 
+let obj1 = {first:10 , second:20};
+let obj2 = {third:30 , fourth:40};
+
+let obj3 = {...obj1,...obj2};
+console.log(obj3);
