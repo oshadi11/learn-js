@@ -225,3 +225,20 @@ let ar1 = [2,3,4,7];
 let ar2 = [...ar1];
 
 console.log(ar2);
+
+//same as we can do it to an object {...obj}
+
+//---------------- REST OPERATOR ------------------
+//same symbol but different task
+
+ar1 = [5,5,5,10,40];
+
+function sum(...args){//rest operator
+    let sum = 0;
+    for (let arg of args) {
+        sum += arg;
+    }
+    console.log(sum);
+}
+
+sum(...ar1);//methnath operator ek dnw
