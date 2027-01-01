@@ -217,3 +217,11 @@ let obj2 = {third:30 , fourth:40};
 
 let obj3 = {...obj1,...obj2};
 console.log(obj3);
+
+//we can get a copy of an array like [...array] with spread operator
+
+let ar1 = [2,3,4,7];
+
+let ar2 = [...ar1];
+
+console.log(ar2);
