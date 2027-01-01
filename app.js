@@ -268,3 +268,9 @@ add mutli line
 , tabes`;
 
 //no error with multi line and ouput will be the same
+
+//--------- INTERPOLATION --------------
+
+let name = 'oshadi';
+
+console.log(`hi my name is ${name}`); //hi my name is oshadi
