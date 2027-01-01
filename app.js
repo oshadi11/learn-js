@@ -242,3 +242,18 @@ function sum(...args){//rest operator
 }
 
 sum(...ar1);//methnath operator ek dnw
+
+//----------------- ARRAY DESTRUCTURING ------------------
+ar1 = [1,2,3,4,5,6,7];
+
+const [first_element,second_element,...other_elements] = ar1;
+
+console.log(first_element);  //1
+console.log(second_element); //2
+console.log(other_elements); //[3,4,5,6,7] when we use spread operator it gives other elements in an array
+
+const [first,second,other_element] = ar1;
+
+console.log(first);  //1
+console.log(second); //2
+console.log(other_element); //3
