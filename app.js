@@ -257,3 +257,14 @@ const [first,second,other_element] = ar1;
 console.log(first);  //1
 console.log(second); //2
 console.log(other_element); //3
+
+//------------------TEMPLATE LITERALS -----------------------
+
+let text = `this is a 
+text that can 
+add mutli line
+    and 
+  spaces
+, tabes`;
+
+//no error with multi line and ouput will be the same
